@@ -1,4 +1,4 @@
-# SiPinjam — Sistem Peminjaman Barang
+# Toolify — Sistem Peminjaman Barang
 
 Aplikasi web untuk manajemen peminjaman barang berbasis sekolah. Terdiri dari tiga bagian:
 
